@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b0a">
+  <title>BG.YUXZZ | Trader</title>
+  <style>
+    :root{--bg:#080b0a;--panel:#101714;--green:#b7ff45;--muted:#a2ada6;--line:#26332b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(circle at 80% 5%,#1b2c1b 0,transparent 28%),var(--bg);color:#f4f7f4;font-family:Inter,Arial,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
+    header{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+    .logo{font-weight:900;letter-spacing:2px}.logo span{color:var(--green)}
+    nav{display:flex;gap:24px;color:var(--muted);font-size:14px}
+    .hero{padding:82px 0 70px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+    .eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:3px}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.02;margin:18px 0}
+    h1 span{color:var(--green)}.lead{color:var(--muted);max-width:560px}
+    .actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+    .btn{padding:13px 20px;border-radius:9px;font-weight:800;background:var(--green);color:#10150d}
+    .btn.alt{background:transparent;color:white;border:1px solid var(--line)}
+    .chart{background:linear-gradient(145deg,#152019,#0c110e);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 25px 80px #0008}
+    .charttop{display:flex;justify-content:space-between;color:var(--muted);font-size:13px}
+    .price{font-size:30px;font-weight:800;margin:12px 0 0}.up{color:var(--green);font-size:13px}
+    .candles{height:190px;display:flex;align-items:center;justify-content:space-around;border-bottom:1px solid var(--line);margin-top:15px;position:relative}
+    .candles:after{content:"";position:absolute;left:0;right:0;top:48%;border-top:1px dashed #405044}
+    .c{width:9px;background:var(--green);border-radius:2px;position:relative;z-index:1}
+    .c:before{content:"";position:absolute;width:2px;height:calc(100% + 22px);background:inherit;left:3px;top:-11px}
+    .c.red{background:#f16b69}
+    section{padding:58px 0}.sectionhead{max-width:650px;margin-bottom:28px}
+    h2{font-size:clamp(28px,4vw,42px);margin:8px 0 12px}.muted{color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:23px}
+    .symbol{font-size:24px;color:var(--green);font-weight:900}.card h3{margin:10px 0 5px}
+    .quote{border-left:3px solid var(--green);padding:8px 0 8px 22px;font-size:clamp(22px,3vw,32px);font-weight:750;max-width:800px}
+    .cta{background:linear-gradient(120deg,#17251a,#101714);border:1px solid var(--line);border-radius:18px;padding:35px;text-align:center}
+    footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+    @media(max-width:760px){nav{display:none}.hero{grid-template-columns:1fr;padding-top:48px}.cards{grid-template-columns:1fr}.chart{margin-top:5px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><a class="logo" href="#">BG<span>.</span>YUXZZ</a><nav><a href="#markets">Markets</a><a href="#mindset">Mindset</a><a href="#about">About</a></nav></header>
+    <main>
+      <section class="hero">
+        <div>
+          <div class="eyebrow">TRADING • DISCIPLINE • GROWTH</div>
+          <h1>TRADE WITH<br><span>CONFIDENCE.</span></h1>
+          <p class="lead">Selamat datang di dunia trading <b>BG.YUXZZ</b>. Belajar membaca market, membangun disiplin, dan terus berkembang. Fokus pada proses, bukan sekadar hasil.</p>
+          <div class="actions"><a class="btn" href="https://www.tiktok.com/@bg.yuxzz" target="_blank" rel="noopener">FOLLOW TIKTOK ↗</a><a class="btn alt" href="#markets">EXPLORE</a></div>
+        </div>
+        <div class="chart">
+          <div class="charttop"><span>MARKET OVERVIEW</span><span>ILLUSTRATION</span></div>
+          <div class="price">XAUUSD <span class="up">↗ MARKET WATCH</span></div>
+          <div class="candles">
+            <i class="c" style="height:38px"></i><i class="c red" style="height:58px"></i><i class="c" style="height:76px"></i><i class="c" style="height:48px"></i><i class="c red" style="height:34px"></i><i class="c" style="height:91px"></i><i class="c" style="height:115px"></i><i class="c red" style="height:72px"></i><i class="c" style="height:130px"></i><i class="c" style="height:151px"></i><i class="c red" style="height:105px"></i><i class="c" style="height:165px"></i>
+          </div>
+          <p class="muted" style="font-size:12px;margin-bottom:0">Candlestick hanya ilustrasi, bukan data harga live.</p>
+        </div>
+      </section>
+      <section id="markets">
+        <div class="sectionhead"><div class="eyebrow">WHAT I WATCH</div><h2>MARKET FOCUS</h2><p class="muted">Kenali instrumen, pahami risikonya, dan jangan pernah masuk market tanpa rencana.</p></div>
+        <div class="cards">
+          <article class="card"><div class="symbol">Au</div><h3>GOLD · XAUUSD</h3><p class="muted">Perhatikan pergerakan emas, level penting, dan volatilitas market.</p></article>
+          <article class="card"><div class="symbol">FX</div><h3>FOREX</h3><p class="muted">Pelajari pasangan mata uang, sesi trading, dan manajemen risiko.</p></article>
+          <article class="card"><div class="symbol">₿</div><h3>CRYPTO</h3><p class="muted">Pahami volatilitas aset digital sebelum mengambil keputusan.</p></article>
+        </div>
+      </section>
+      <section id="mindset">
+        <div class="eyebrow">THE TRADER MINDSET</div>
+        <p class="quote">“Disiplin menjaga modal. Kesabaran menjaga peluang. Konsistensi membangun perjalanan.”</p>
+        <p class="muted">Trading bukan tentang menang setiap saat. Buat rencana, batasi risiko, evaluasi keputusan, dan jangan biarkan emosi mengendalikan posisi.</p>
+      </section>
+      <section id="about"><div class="cta"><div class="eyebrow">CONNECT WITH ME</div><h2>LET'S GROW TOGETHER.</h2><p class="muted">Ikuti perjalanan dan konten trading BG.YUXZZ di TikTok.</p><a class="btn" href="https://www.tiktok.com/@bg.yuxzz" target="_blank" rel="noopener">@BG.YUXZZ ON TIKTOK ↗</a></div></section>
+    </main>
+    <footer>© 2026 BG.YUXZZ · Trading education & market discussion.<br>Disclaimer: Konten ini untuk edukasi dan informasi, bukan ajakan membeli/menjual aset atau nasihat keuangan. Trading memiliki risiko kerugian.</footer>
+  </div>
+</body>
+</html>
